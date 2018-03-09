@@ -12,3 +12,11 @@ In Ruby, everything is an object.
     To exit the `ri documentation`, type **q**, to exit `ri terminal` itself and return to your terminal, press **ctrl + d**
 
 4. To get the type of a Ruby object, use the `self.class` method. You can even use `self.class.subclass` to find the classes it was derived from. 
+
+5. To concatenate in place (without creating a new string), use the shovel operator `<<`. For example: If a = "Hello"
+
+   You can use `a << "Lorna"` to concatenate instead of `a += "Lorna"`
+
+   Check out [this link](https://stackoverflow.com/questions/4684446/why-is-the-shovel-operator-preferred-over-plus-equals-when-building-a) for further explanation. 
+
+6. 
