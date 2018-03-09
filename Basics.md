@@ -11,4 +11,4 @@ In Ruby, everything is an object.
 
     To exit the `ri documentation`, type **q**, to exit `ri terminal` itself and return to your terminal, press **ctrl + d**
 
-4. 
+4. To get the type of a Ruby object, use the `self.class` method. You can even use `self.class.subclass` to find the classes it was derived from. 
