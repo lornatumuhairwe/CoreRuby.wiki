@@ -1,0 +1,14 @@
+In Ruby, everything is an object. 
+
+1. To see the current object you are working with, type 
+
+         print self
+2.  Inorder to acess the methods associated with your current object, use
+
+         self.methods
+
+3. When accessing documentation via `ri`, you can type `ri Integer.odd?` from the command line. Or, you can type `ri`, then inside the `ri terminal`, type the methods you need to see eg `odd?`. However, the ri documentation may not be substantial since it is generated from comments in the ruby source code so not method is documented sufficiently.
+
+    To exit the `ri documentation`, type **q**, to exit `ri terminal` itself and return to your terminal, press **ctrl + d**
+
+4. 
