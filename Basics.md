@@ -19,4 +19,4 @@ In Ruby, everything is an object.
 
    Check out [this link](https://stackoverflow.com/questions/4684446/why-is-the-shovel-operator-preferred-over-plus-equals-when-building-a) for further explanation. 
 
-6. 
+6. To check if something is equal to 0, you don't always need to use `number == 0`; You can use `number.zero?` instead.
