@@ -20,3 +20,25 @@ In Ruby, everything is an object.
    Check out [this link](https://stackoverflow.com/questions/4684446/why-is-the-shovel-operator-preferred-over-plus-equals-when-building-a) for further explanation. 
 
 6. To check if something is equal to 0, you don't always need to use `number == 0`; You can use `number.zero?` instead.
+
+7. To check if an array contains a particular element, you can use the `.includes?` method. For example:
+
+   `[2, 3].includes?(2)`
+
+   It returns true if it exists, and false otherwise
+
+8. The difference between the three dot(1...5) and the two dot(1..5) syntax of creating ruby arrays. The three dot syntax does not includes the last digit specified, but the two dot syntax includes it. To explain further: 
+   
+   `(1...5).include?(5)` -> would `return false`
+
+    But:
+
+    `(1..5).include?(5)` -> would `return true`
+
+9. The `.none?` method passes each element of a collection into a given block and returns true if none of the elements return true. 
+
+       %w{ant bear cat}.none? { |word| word.length == 5 } #=> true
+
+       %w{ant bear cat}.none? { |word| word.length == 4 } #=> false
+
+10. Global variable are defined starting with the dollar sign `$` e.g. `$hash`
